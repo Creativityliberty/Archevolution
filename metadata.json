@@ -1,0 +1,5 @@
+{
+  "name": "AES - Architecture Evolution Specialist",
+  "description": "An intelligent agent system designed to evolve software architectures incrementally from initial state to full vision using multi-agent reasoning, Mermaid diagrams, and detailed migration roadmaps.",
+  "requestFramePermissions": []
+}
